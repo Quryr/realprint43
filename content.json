@@ -1,0 +1,989 @@
+{
+  "heroMode": "classic",
+  "siteTexts": {
+    "heroTitle": "Цифровая типография в Кирове",
+    "heroSubtitle": "Полиграфия от 4 ₽, широкоформатная печать А0 и срочные печати от 1 часа. Листайте 3D-альбом образцов ниже.",
+    "workshopsTitle": "Полный цикл печати под одной крышей",
+    "workshopsSubtitle": "Нажмите на направление, чтобы изучить расценки участка и перейти сразу к точному расчёту тиража.",
+    "calcTitle": "Рассчитайте тираж за 15 секунд",
+    "catalogTitle": "Актуальный прайс и работы",
+    "promoTitle": "Карта со скидкой −15% за отзыв",
+    "promoText": "Оставьте отзыв на любой площадке после получения заказа и получите карту постоянного клиента со скидкой 15% на полиграфию, баннеры и печати.",
+    "address": "г. Киров, ул. Ленина, 73",
+    "addressDetail": "СПК Маркет, 2 этаж",
+    "hoursWeek": "Пн–Пт: 08:30–18:00",
+    "hoursSat": "Сб: 08:30–14:00 · Вс: выходной",
+    "phoneDisplay": "+7 (8332) 44-43-30"
+  },
+  "workshops": [
+    {
+      "id": "polygraphy",
+      "num": "01",
+      "accent": "text-[#38bdf8]",
+      "borderAccent": "hover:border-[#009fe3]",
+      "badgeBg": "bg-[#0b0e18]/85 text-[#38bdf8] border-[#009fe3]/55",
+      "dot": "bg-[#009fe3]",
+      "title": "Оперативная полиграфия",
+      "tag": "Главный профиль",
+      "leadTime": "От 1 часа",
+      "priceFrom": "от 1,5 ₽",
+      "summary": "Визитки на плотном картоне от 4 ₽, листовки до А3 от 1,5 ₽, буклеты, каталоги, брошюровка на пружину, ламинация до SRA3 и календари.",
+      "image": "./images/editorial-poly.jpg",
+      "highlights": [
+        {
+          "label": "Визитки",
+          "price": "4 ₽"
+        },
+        {
+          "label": "Листовки до А3",
+          "price": "1,5 ₽"
+        },
+        {
+          "label": "Ламинация SRA3",
+          "price": "50 ₽"
+        },
+        {
+          "label": "Брошюровка",
+          "price": "100 ₽"
+        }
+      ]
+    },
+    {
+      "id": "wide",
+      "num": "02",
+      "accent": "text-[#facc15]",
+      "borderAccent": "hover:border-[#eab308]",
+      "badgeBg": "bg-[#0b0e18]/85 text-[#facc15] border-[#eab308]/55",
+      "dot": "bg-[#eab308]",
+      "title": "Широкоформатная печать",
+      "tag": "Формат до А0+",
+      "leadTime": "От 1 дня",
+      "priceFrom": "800 ₽/м²",
+      "summary": "Литые баннеры 440 г с проклейкой и люверсами, печать на самоклеящейся плёнке, плоттерная резка Oracal, чертежи А3–А0, таблички и Roll-Up.",
+      "image": "./images/editorial-wide.jpg",
+      "highlights": [
+        {
+          "label": "Баннер 440 г",
+          "price": "800 ₽/м²"
+        },
+        {
+          "label": "Самоклейка",
+          "price": "1 200 ₽/м²"
+        },
+        {
+          "label": "Чертежи А3–А0",
+          "price": "80 ₽"
+        },
+        {
+          "label": "Стенд Roll-Up",
+          "price": "4 990 ₽"
+        }
+      ]
+    },
+    {
+      "id": "stamps",
+      "num": "03",
+      "accent": "text-[#fb7185]",
+      "borderAccent": "hover:border-[#d81b68]",
+      "badgeBg": "bg-[#0b0e18]/85 text-[#fb7185] border-[#d81b68]/55",
+      "dot": "bg-[#d81b68]",
+      "title": "Печати, штампы и клише",
+      "tag": "Срочный выпуск",
+      "leadTime": "От 1 часа",
+      "priceFrom": "от 700 ₽",
+      "summary": "Новые печати для ИП, ООО и врачей на ручной и автоматической оснастке, восстановление клише по оттиску на бумаге и автоштампы.",
+      "image": "./images/editorial-stamp.jpg",
+      "highlights": [
+        {
+          "label": "Клише по оттиску",
+          "price": "700 ₽"
+        },
+        {
+          "label": "Ручная печать",
+          "price": "900 ₽"
+        },
+        {
+          "label": "Автомат ИП / ООО",
+          "price": "1 500 ₽"
+        },
+        {
+          "label": "Автоштамп",
+          "price": "900 ₽"
+        }
+      ]
+    },
+    {
+      "id": "photos",
+      "num": "04",
+      "accent": "text-[#a78bfa]",
+      "borderAccent": "hover:border-[#8b5cf6]",
+      "badgeBg": "bg-[#0b0e18]/85 text-[#c4b5fd] border-[#8b5cf6]/55",
+      "dot": "bg-[#8b5cf6]",
+      "title": "Печать фотографий",
+      "tag": "10×15, А5, А4, Polaroid",
+      "leadTime": "От 1 часа",
+      "priceFrom": "от 15 ₽",
+      "summary": "Яркая фотопечать на глянцевой и матовой плотной бумаге: стандартные 10×15, формат А5 и А4, а также стильные фотокарточки Polaroid.",
+      "image": "./images/polygraphy.jpg",
+      "highlights": [
+        {
+          "label": "10×15 (от 500 шт.)",
+          "price": "15 ₽"
+        },
+        {
+          "label": "10×15 (от 100 шт.)",
+          "price": "20 ₽"
+        },
+        {
+          "label": "Фото Polaroid",
+          "price": "от 25 ₽"
+        },
+        {
+          "label": "Формат А5 / А4",
+          "price": "от 40 ₽"
+        }
+      ]
+    },
+    {
+      "id": "canvas",
+      "num": "05",
+      "accent": "text-[#34d399]",
+      "borderAccent": "hover:border-[#10b981]",
+      "badgeBg": "bg-[#0b0e18]/85 text-[#6ee7b7] border-[#10b981]/55",
+      "dot": "bg-[#10b981]",
+      "title": "Картины на холсте",
+      "tag": "С подрамником",
+      "leadTime": "От 1 дня",
+      "priceFrom": "от 990 ₽",
+      "summary": "Печать ваших фотографий и портретов на плотном интерьерном холсте с галерейной натяжкой на деревянный подрамник и подготовкой коллажей.",
+      "image": "./images/banner.jpg",
+      "highlights": [
+        {
+          "label": "Холст 30×40 см",
+          "price": "от 990 ₽"
+        },
+        {
+          "label": "Холст 40×60 см",
+          "price": "от 1 490 ₽"
+        },
+        {
+          "label": "Холст 50×70 см",
+          "price": "от 1 990 ₽"
+        },
+        {
+          "label": "Фотоколлаж",
+          "price": "под ключ"
+        }
+      ]
+    },
+    {
+      "id": "merch",
+      "num": "06",
+      "accent": "text-[#fb923c]",
+      "borderAccent": "hover:border-[#f97316]",
+      "badgeBg": "bg-[#0b0e18]/85 text-[#fdba74] border-[#f97316]/55",
+      "dot": "bg-[#f97316]",
+      "title": "Печать на футболках и кружках",
+      "tag": "Подарки и мерч",
+      "leadTime": "От 1 часа",
+      "priceFrom": "от 250 ₽",
+      "summary": "Стойкая DTF-печать на белых и цветных футболках и спецодежде, а также кружки с вашим фото или логотипом — от 1 штуки и оптом для команд.",
+      "image": "./images/mugs.jpg",
+      "highlights": [
+        {
+          "label": "Кружка (от 36 шт.)",
+          "price": "250 ₽"
+        },
+        {
+          "label": "Кружка (1 шт.)",
+          "price": "600 ₽"
+        },
+        {
+          "label": "Принт А4 (от 3 шт.)",
+          "price": "350 ₽"
+        },
+        {
+          "label": "Принт А4 (1 шт.)",
+          "price": "500 ₽"
+        }
+      ]
+    }
+  ],
+  "catalog": [
+    {
+      "id": "poly-cards",
+      "direction": "polygraphy",
+      "directionLabel": "Полиграфия",
+      "name": "Визитки (цветные и ч/б)",
+      "price": 4,
+      "oldPrice": 7,
+      "unit": "за шт.",
+      "leadTime": "От 1 часа",
+      "inStock": true,
+      "featured": true,
+      "note": "Двусторонние, односторонние и с ламинацией. Цифровая лазерная печать на плотной бумаге.",
+      "image": "./images/cards.jpg"
+    },
+    {
+      "id": "poly-flyers",
+      "direction": "polygraphy",
+      "directionLabel": "Полиграфия",
+      "name": "Листовки и флаеры до А3",
+      "price": 1.5,
+      "oldPrice": null,
+      "unit": "за шт.",
+      "leadTime": "От 1 часа",
+      "inStock": true,
+      "featured": true,
+      "note": "Форматы до А3, фальцовка в буклеты, оперативные и крупные тиражи до 10 000 экз.",
+      "image": "./images/flyers.jpg"
+    },
+    {
+      "id": "poly-catalog",
+      "direction": "polygraphy",
+      "directionLabel": "Полиграфия",
+      "name": "Буклеты, каталоги и брошюровка",
+      "price": 100,
+      "oldPrice": null,
+      "unit": "переплёт",
+      "leadTime": "От 1 часа",
+      "inStock": true,
+      "featured": false,
+      "note": "Многостраничные издания, журналы, проекты. В переплёт входит пластиковая пружина и обложки.",
+      "image": "./images/polygraphy.jpg"
+    },
+    {
+      "id": "poly-calendars",
+      "direction": "polygraphy",
+      "directionLabel": "Полиграфия",
+      "name": "Календари (карманные, домики, квартальные)",
+      "price": 10,
+      "oldPrice": null,
+      "unit": "от 10 ₽",
+      "leadTime": "От 1 дня",
+      "inStock": true,
+      "featured": false,
+      "note": "Карманные от 10 ₽, календари-домики от 50 ₽, перекидные и фирменные с вашим лого или фото.",
+      "image": "./images/collage-poly.jpg"
+    },
+    {
+      "id": "poly-lamination",
+      "direction": "polygraphy",
+      "directionLabel": "Полиграфия",
+      "name": "Двусторонняя ламинация А6–SRA3",
+      "price": 50,
+      "oldPrice": 70,
+      "unit": "за лист",
+      "leadTime": "При вас",
+      "inStock": true,
+      "featured": false,
+      "note": "Надёжная защита любых документов, меню, грамот и сертификатов от А6 до SRA3.",
+      "image": "./images/polygraphy.jpg"
+    },
+    {
+      "id": "poly-photos",
+      "direction": "photos",
+      "directionLabel": "Печать фото",
+      "name": "Печать фотографий 10×15 (до А0)",
+      "price": 15,
+      "oldPrice": 35,
+      "unit": "от 500 шт.",
+      "leadTime": "От 1 часа",
+      "inStock": true,
+      "featured": true,
+      "note": "Матовая и глянцевая фотобумага: 1 шт. — 35 ₽, от 10 — 30 ₽, от 50 — 25 ₽, от 100 — 20 ₽, от 500 — 15 ₽. Также печатаем А5, А4, А3 и большие форматы до А0.",
+      "image": "./images/collage-poly.jpg"
+    },
+    {
+      "id": "poly-mugs",
+      "direction": "merch",
+      "directionLabel": "Футболки и кружки",
+      "name": "Кружки с вашим логотипом или фото",
+      "price": 250,
+      "oldPrice": 750,
+      "unit": "от 36 шт.",
+      "leadTime": "От 1 часа",
+      "inStock": true,
+      "featured": true,
+      "note": "1 шт. — 600 ₽, от 3 шт. — 450 ₽, от 12 шт. — 350 ₽, от 36 шт. — 250 ₽. Подарочные, парные и корпоративные партии.",
+      "image": "./images/mugs.jpg"
+    },
+    {
+      "id": "poly-tshirts",
+      "direction": "merch",
+      "directionLabel": "Футболки и кружки",
+      "name": "Футболки и спецодежда (DTF-печать)",
+      "price": 350,
+      "oldPrice": 500,
+      "unit": "принт от 3 шт.",
+      "leadTime": "От 1 часа",
+      "inStock": true,
+      "featured": true,
+      "note": "Белые и цветные, Х/Б и двухслойные: принт А4 — 500 ₽ (от 3 шт. — 350 ₽), футболка +590 ₽. Стойкая печать, не трескается после стирок.",
+      "image": "./images/tshirts.jpg"
+    },
+    {
+      "id": "canvas-portrait",
+      "direction": "canvas",
+      "directionLabel": "Картины на холсте",
+      "name": "Картина на холсте на подрамнике",
+      "price": 990,
+      "oldPrice": null,
+      "unit": "от 30×40 см",
+      "leadTime": "От 1 дня",
+      "inStock": true,
+      "featured": true,
+      "note": "Печать вашего фото на плотном холсте с галерейной натяжкой на деревянный подрамник. Популярные форматы: 30×40, 40×60, 50×70, 60×90 см.",
+      "image": "./images/banner.jpg"
+    },
+    {
+      "id": "canvas-collage",
+      "direction": "canvas",
+      "directionLabel": "Картины на холсте",
+      "name": "Фотоколлаж и обработка портрета на холсте",
+      "price": 1490,
+      "oldPrice": null,
+      "unit": "под ключ",
+      "leadTime": "1–2 дня",
+      "inStock": true,
+      "featured": false,
+      "note": "Соберём памятный коллаж из семейных фото или стилизуем портрет в подарок, согласуем макет до печати и натянем на подрамник.",
+      "image": "./images/collage-poly.jpg"
+    },
+    {
+      "id": "wide-banner",
+      "direction": "wide",
+      "directionLabel": "Широкоформатка",
+      "name": "Печать на баннере 440 г с люверсами",
+      "price": 800,
+      "oldPrice": 990,
+      "unit": "за м²",
+      "leadTime": "От 1 дня",
+      "inStock": true,
+      "featured": true,
+      "note": "Плотный баннер 440 г/м², аккуратная проклейка периметра и установка металлических люверсов.",
+      "image": "./images/banner.jpg"
+    },
+    {
+      "id": "wide-vinyl",
+      "direction": "wide",
+      "directionLabel": "Широкоформатка",
+      "name": "Печать на самоклеящейся плёнке",
+      "price": 1200,
+      "oldPrice": 1500,
+      "unit": "за м²",
+      "leadTime": "От 1 дня",
+      "inStock": true,
+      "featured": false,
+      "note": "Полноцветная самоклейка: А4 — 70 ₽, А3 — 140 ₽, А2 — 300 ₽, А1 — 600 ₽, 1 200 ₽/м².",
+      "image": "./images/vinyl.jpg"
+    },
+    {
+      "id": "wide-blueprints",
+      "direction": "wide",
+      "directionLabel": "Широкоформатка",
+      "name": "Печать чертежей А3–А0 и техпланов",
+      "price": 80,
+      "oldPrice": 100,
+      "unit": "за лист",
+      "leadTime": "При вас",
+      "inStock": true,
+      "featured": false,
+      "note": "От А3 до А0, цветные и чёрно-белые, на простой бумаге и ватмане. Проекты и планы.",
+      "image": "./images/blueprints.jpg"
+    },
+    {
+      "id": "wide-signs",
+      "direction": "wide",
+      "directionLabel": "Широкоформатка",
+      "name": "Вывески, таблички, режимники и Roll-Up",
+      "price": 100,
+      "oldPrice": null,
+      "unit": "таблички от",
+      "leadTime": "1 день",
+      "inStock": true,
+      "featured": false,
+      "note": "Информационные таблички на пластике от 100 ₽, плоттерная резка Oracal от 1 000 ₽, Roll-Up 85×200 — 4 990 ₽, Х-стенд — 3 990 ₽.",
+      "image": "./images/signs.jpg"
+    },
+    {
+      "id": "stamp-cliche",
+      "direction": "stamps",
+      "directionLabel": "Печати и штампы",
+      "name": "Клише для печати (новое или по оттиску)",
+      "price": 700,
+      "oldPrice": 900,
+      "unit": "за клише",
+      "leadTime": "От 1 часа",
+      "inStock": true,
+      "featured": true,
+      "note": "Изготовление нового клише или точное восстановление по оттиску на вашу оснастку.",
+      "image": "./images/stamps.jpg"
+    },
+    {
+      "id": "stamp-auto",
+      "direction": "stamps",
+      "directionLabel": "Печати и штампы",
+      "name": "Автоматическая печать ИП / ООО и врача",
+      "price": 1500,
+      "oldPrice": null,
+      "unit": "под ключ",
+      "leadTime": "От 1 часа",
+      "inStock": true,
+      "featured": false,
+      "note": "Круглая автоматическая печать — 1 500 ₽, ручная круглая — 900 ₽, автоштамп — от 900 ₽, заправка печатей.",
+      "image": "./images/stamps.jpg"
+    }
+  ],
+  "calcPresets": {
+    "polygraphy": {
+      "label": "Полиграфия",
+      "items": [
+        {
+          "id": "c-cards",
+          "name": "Визитки",
+          "unitPrice": 4,
+          "unitLabel": "шт.",
+          "quantities": [
+            100,
+            200,
+            500,
+            1000
+          ],
+          "defaultQty": 200,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 7
+            },
+            {
+              "minQty": 100,
+              "price": 6
+            },
+            {
+              "minQty": 200,
+              "price": 5
+            },
+            {
+              "minQty": 500,
+              "price": 4.5
+            },
+            {
+              "minQty": 1000,
+              "price": 4
+            }
+          ],
+          "note": "Чем больше тираж, тем ниже цена за штуку · двусторонние и с ламинацией"
+        },
+        {
+          "id": "c-flyers",
+          "name": "Листовки / флаеры",
+          "unitPrice": 1.5,
+          "unitLabel": "шт.",
+          "quantities": [
+            200,
+            500,
+            1000,
+            3000
+          ],
+          "defaultQty": 500,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 5
+            },
+            {
+              "minQty": 200,
+              "price": 3.5
+            },
+            {
+              "minQty": 500,
+              "price": 2.5
+            },
+            {
+              "minQty": 1000,
+              "price": 2
+            },
+            {
+              "minQty": 3000,
+              "price": 1.5
+            }
+          ],
+          "note": "Форматы до А3, тиражи до 10 000 экз. · цена зависит от тиража"
+        },
+        {
+          "id": "c-calendars",
+          "name": "Календари-домики",
+          "unitPrice": 50,
+          "unitLabel": "шт.",
+          "quantities": [
+            10,
+            30,
+            50,
+            100
+          ],
+          "defaultQty": 30,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 80
+            },
+            {
+              "minQty": 10,
+              "price": 70
+            },
+            {
+              "minQty": 30,
+              "price": 60
+            },
+            {
+              "minQty": 50,
+              "price": 55
+            },
+            {
+              "minQty": 100,
+              "price": 50
+            }
+          ],
+          "note": "Домики от 50 ₽/шт. при тираже от 100 шт. (карманные от 10 ₽)"
+        },
+        {
+          "id": "c-lamination",
+          "name": "Двусторонняя ламинация",
+          "unitPrice": 50,
+          "unitLabel": "лист.",
+          "quantities": [
+            1,
+            5,
+            10,
+            25
+          ],
+          "defaultQty": 5,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 70
+            },
+            {
+              "minQty": 5,
+              "price": 60
+            },
+            {
+              "minQty": 10,
+              "price": 55
+            },
+            {
+              "minQty": 25,
+              "price": 50
+            }
+          ],
+          "note": "Форматы А6–SRA3, при вас · скидка от объёма"
+        }
+      ]
+    },
+    "wide": {
+      "label": "Широкоформатка",
+      "items": [
+        {
+          "id": "w-banner",
+          "name": "Баннер 440 г с люверсами",
+          "unitPrice": 800,
+          "unitLabel": "м²",
+          "quantities": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "defaultQty": 2,
+          "note": "800 ₽/м², проклейка и установка люверсов"
+        },
+        {
+          "id": "w-vinyl",
+          "name": "Самоклеящаяся плёнка",
+          "unitPrice": 1200,
+          "unitLabel": "м²",
+          "quantities": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "defaultQty": 1,
+          "note": "1 200 ₽/м² (или штучно от А4 за 70 ₽)"
+        },
+        {
+          "id": "w-rollup",
+          "name": "Стенд Roll-Up 85×200 см",
+          "unitPrice": 4990,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "defaultQty": 1,
+          "note": "4 990 ₽ полный комплект (стенд + баннер), за 1 день"
+        },
+        {
+          "id": "w-xstand",
+          "name": "Мобильный Х-стенд 1,8×0,8 м",
+          "unitPrice": 3990,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "defaultQty": 1,
+          "note": "3 990 ₽ полный комплект (стенд, баннер, чехол)"
+        },
+        {
+          "id": "w-blueprints",
+          "name": "Чертежи А3–А0",
+          "unitPrice": 80,
+          "unitLabel": "лист.",
+          "quantities": [
+            5,
+            10,
+            25,
+            50
+          ],
+          "defaultQty": 10,
+          "note": "от 80 ₽/лист, цвет и ч/б, ватман и простая бумага"
+        }
+      ]
+    },
+    "stamps": {
+      "label": "Печати и штампы",
+      "items": [
+        {
+          "id": "s-auto",
+          "name": "Автоматическая печать ИП / ООО",
+          "unitPrice": 1500,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3
+          ],
+          "defaultQty": 1,
+          "note": "1 500 ₽ под ключ, срочно от 1 часа"
+        },
+        {
+          "id": "s-doctor",
+          "name": "Автоматическая печать врача",
+          "unitPrice": 1500,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2
+          ],
+          "defaultQty": 1,
+          "note": "1 500 ₽ под ключ"
+        },
+        {
+          "id": "s-hand",
+          "name": "Ручная круглая печать",
+          "unitPrice": 900,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3
+          ],
+          "defaultQty": 1,
+          "note": "900 ₽ с ручной оснасткой"
+        },
+        {
+          "id": "s-stamp",
+          "name": "Автоматический штамп",
+          "unitPrice": 900,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3
+          ],
+          "defaultQty": 1,
+          "note": "от 900 ₽ в зависимости от размера"
+        },
+        {
+          "id": "s-cliche",
+          "name": "Клише новое / по оттиску",
+          "unitPrice": 700,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3
+          ],
+          "defaultQty": 1,
+          "note": "700 ₽ (была 900 ₽), без замены оснастки"
+        }
+      ]
+    },
+    "photos": {
+      "label": "Печать фото",
+      "items": [
+        {
+          "id": "c-photos",
+          "name": "Фотографии 10×15",
+          "unitPrice": 15,
+          "unitLabel": "шт.",
+          "quantities": [
+            10,
+            50,
+            100,
+            500
+          ],
+          "defaultQty": 100,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 35
+            },
+            {
+              "minQty": 10,
+              "price": 30
+            },
+            {
+              "minQty": 50,
+              "price": 25
+            },
+            {
+              "minQty": 100,
+              "price": 20
+            },
+            {
+              "minQty": 500,
+              "price": 15
+            }
+          ],
+          "note": "1 шт. — 35 ₽, от 10 — 30 ₽, от 50 — 25 ₽, от 100 — 20 ₽, от 500 — 15 ₽"
+        },
+        {
+          "id": "p-a5",
+          "name": "Фотопечать А5 (15×21 см)",
+          "unitPrice": 40,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            5,
+            10,
+            30
+          ],
+          "defaultQty": 5,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 45
+            },
+            {
+              "minQty": 10,
+              "price": 40
+            },
+            {
+              "minQty": 30,
+              "price": 35
+            }
+          ],
+          "note": "Глянцевая и матовая плотная фотобумага 15×21 см, от 1 часа"
+        },
+        {
+          "id": "p-a4",
+          "name": "Фотопечать А4 (21×30 см)",
+          "unitPrice": 60,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            5,
+            10,
+            30
+          ],
+          "defaultQty": 5,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 70
+            },
+            {
+              "minQty": 10,
+              "price": 60
+            },
+            {
+              "minQty": 30,
+              "price": 50
+            }
+          ],
+          "note": "Глянцевая и матовая плотная фотобумага 21×30 см, от 1 часа"
+        },
+        {
+          "id": "p-polaroid",
+          "name": "Полароид (Polaroid)",
+          "unitPrice": 30,
+          "unitLabel": "шт.",
+          "quantities": [
+            10,
+            20,
+            30,
+            50
+          ],
+          "defaultQty": 10,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 35
+            },
+            {
+              "minQty": 10,
+              "price": 30
+            },
+            {
+              "minQty": 30,
+              "price": 25
+            },
+            {
+              "minQty": 50,
+              "price": 20
+            }
+          ],
+          "note": "Фотокарточки в стиле Полароид с белой рамкой для альбомов и подарков"
+        }
+      ]
+    },
+    "canvas": {
+      "label": "Картины на холсте",
+      "items": [
+        {
+          "id": "cv-3040",
+          "name": "Холст 30×40 см на подрамнике",
+          "unitPrice": 990,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3
+          ],
+          "defaultQty": 1,
+          "note": "Галерейная натяжка на деревянный подрамник, готово от 1 дня"
+        },
+        {
+          "id": "cv-4060",
+          "name": "Холст 40×60 см на подрамнике",
+          "unitPrice": 1490,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3
+          ],
+          "defaultQty": 1,
+          "note": "Популярный подарочный размер для портретов и интерьеров"
+        },
+        {
+          "id": "cv-5070",
+          "name": "Холст 50×70 см на подрамнике",
+          "unitPrice": 1990,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            2,
+            3
+          ],
+          "defaultQty": 1,
+          "note": "Крупный формат, при необходимости соберём фотоколлаж"
+        }
+      ]
+    },
+    "merch": {
+      "label": "Футболки и кружки",
+      "items": [
+        {
+          "id": "c-mugs",
+          "name": "Кружки с лого / фото",
+          "unitPrice": 250,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            3,
+            12,
+            36
+          ],
+          "defaultQty": 12,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 600
+            },
+            {
+              "minQty": 3,
+              "price": 450
+            },
+            {
+              "minQty": 12,
+              "price": 350
+            },
+            {
+              "minQty": 36,
+              "price": 250
+            }
+          ],
+          "note": "1 шт. — 600 ₽, от 3 — 450 ₽, от 12 — 350 ₽, от 36 — 250 ₽"
+        },
+        {
+          "id": "c-tshirts",
+          "name": "Принт А4 на футболку (DTF)",
+          "unitPrice": 350,
+          "unitLabel": "шт.",
+          "quantities": [
+            1,
+            3,
+            10,
+            20
+          ],
+          "defaultQty": 10,
+          "tiers": [
+            {
+              "minQty": 1,
+              "price": 500
+            },
+            {
+              "minQty": 3,
+              "price": 350
+            }
+          ],
+          "note": "1 шт. — 500 ₽, от 3 шт. — 350 ₽ (футболка +590 ₽ при необходимости)"
+        }
+      ]
+    }
+  },
+  "stampPresets": [
+    {
+      "id": "round-auto",
+      "label": "Круглая ИП / ООО",
+      "price": 1500,
+      "caption": "Автоматическая круглая печать · 1 500 ₽ · от 1 часа",
+      "ringText": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ • КИРОВ •",
+      "centerText": "РЕАЛ ПРИНТ"
+    },
+    {
+      "id": "doctor",
+      "label": "Печать врача",
+      "price": 1500,
+      "caption": "Автоматическая печать врача · 1 500 ₽ · от 1 часа",
+      "ringText": "ВРАЧ • КИРОВСКАЯ ОБЛАСТЬ • МЕДИЦИНСКАЯ ПЕЧАТЬ •",
+      "centerText": "ВРАЧ"
+    },
+    {
+      "id": "rect-stamp",
+      "label": "Автоштамп",
+      "price": 900,
+      "caption": "Автоматический штамп с реквизитами · от 900 ₽",
+      "ringText": "ДОКУМЕНТЫ ПРОВЕРЕНЫ • КИРОВ • ЛЕНИНА, 73 •",
+      "centerText": "ОПЛАЧЕНО"
+    }
+  ]
+}
