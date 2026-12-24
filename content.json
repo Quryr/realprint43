@@ -860,7 +860,7 @@
         {
           "id": "cv-3040",
           "name": "Холст 30×40 см на подрамнике",
-          "unitPrice": 990,
+          "unitPrice": 1300,
           "unitLabel": "шт.",
           "quantities": [
             1,
@@ -873,7 +873,7 @@
         {
           "id": "cv-4060",
           "name": "Холст 40×60 см на подрамнике",
-          "unitPrice": 1490,
+          "unitPrice": 1900,
           "unitLabel": "шт.",
           "quantities": [
             1,
@@ -886,7 +886,7 @@
         {
           "id": "cv-5070",
           "name": "Холст 50×70 см на подрамнике",
-          "unitPrice": 1990,
+          "unitPrice": 2500,
           "unitLabel": "шт.",
           "quantities": [
             1,
